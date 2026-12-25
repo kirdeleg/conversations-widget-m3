@@ -1,0 +1,28 @@
+Copyright (c) 2026 Kyrylo Delehoidin (kirdeleg). All Rights Reserved.
+
+SOURCE-AVAILABLE LICENSE — PERSONAL AUDIT & BUILD ONLY
+
+This source code is made publicly available strictly for transparency,
+security auditing, and personal, non-commercial compilation on your own device.
+
+Permissions:
+- You may view, clone, and compile this source code for personal, non-commercial
+  use on your own Android device.
+- You may submit bug reports, feature suggestions, and pull requests to the
+  official repository (https://github.com/kirdeleg/conversations-widget-m3).
+
+Restrictions:
+- You may NOT redistribute, republish, re-upload, or distribute compiled binaries
+  (APKs / AABs) or modified versions of this software on GitHub, Google Play,
+  third-party app stores, Telegram channels, websites, or any other platform
+  without prior written permission from the copyright holder.
+- You may NOT rebrand, remove attribution or "Made in Ukraine" notices, or use
+  any portion of this codebase in commercial or proprietary products.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

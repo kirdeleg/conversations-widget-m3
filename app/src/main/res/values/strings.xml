@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conversations</string>
+    <string name="widget_name">Conversations</string>
+    <string name="widget_description">Unified conversations widget for Telegram, Slack, Messages, Viber, and other messengers in Material 3 Expressive style.</string>
+    <string name="notification_listener_label">Conversations — Notification Access</string>
+
+    <string name="tab_widget">Widget</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_feed">Chats</string>
+    <string name="title_feed">Conversations Feed</string>
+
+    <string name="widget_loading">Loading conversations…</string>
+    <string name="empty_title">All caught up</string>
+    <string name="empty_subtitle">No new messages</string>
+    <string name="empty_feed_hint">Once a message arrives from a selected messenger, it will appear here and on your widget.</string>
+    <string name="demo_badge">Demo</string>
+    <string name="demo_tap_toast">Demo mode: tapping opens the real chat</string>
+
+    <string name="pin_widget_sent">Widget pin request sent</string>
+    <string name="pin_widget_unsupported">Add the widget from your home screen</string>
+    <string name="configure_done">Done</string>
+    <string name="cd_open_settings">Open widget settings</string>
+    <string name="cd_open_chat">Open conversation</string>
+    <string name="cd_clear_search">Clear</string>
+
+    <!-- Access Card -->
+    <string name="access_granted_title">Notification access active</string>
+    <string name="access_needed_title">Notification access needed</string>
+    <string name="access_connected_subtitle">Listener connected locally • Selected apps: %1$d</string>
+    <string name="access_connecting_subtitle">Access granted, connecting listener… • Apps: %1$d</string>
+    <string name="access_needed_subtitle">100% on-device, no logins or APIs, zero battery drain</string>
+    <string name="btn_grant_access">Grant access</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_settings">Settings</string>
+    <string name="restricted_title">Android 13–16: if the switch is greyed out</string>
+    <string name="restricted_steps">1. Tap “Open app info” below.\n2. Tap the ⋮ menu in the top-right corner → “Allow restricted settings” (confirm with PIN/biometrics).\n3. Return here and enable “Conversations” in Notification Access.</string>
+    <string name="btn_open_app_info">Open app info</string>
+
+    <!-- Preview Card -->
+    <string name="preview_title">Live preview</string>
+    <string name="preview_subtitle">Check all 4 adaptive widget sizes</string>
+    <string name="btn_add_widget">Add widget to home screen</string>
+
+    <!-- Display Mode -->
+    <string name="display_mode_title">Display mode</string>
+    <string name="mode_unread_title">Unread only</string>
+    <string name="mode_unread_subtitle">Read a message in your messenger → chat disappears from the widget immediately.</string>
+    <string name="mode_recent_title">Recent conversations</string>
+    <string name="mode_recent_subtitle">Keeps up to 30 recent chats locally on device and clears the unread badge when read.</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_mode_title">Demo mode</string>
+    <string name="demo_mode_subtitle">Sample Telegram, Slack, Viber, and Messages chats to preview 4×1 / 2×2 / 4×3 / 4×4</string>
+
+    <!-- Language -->
+    <string name="language_title">Language</string>
+    <string name="language_subtitle">Applies to both the app and the home screen widget</string>
+    <string name="language_system">System</string>
+    <string name="language_ukrainian">Українська</string>
+    <string name="language_english">English</string>
+
+    <!-- Apps Picker -->
+    <string name="search_apps_placeholder">Search apps…</string>
+    <string name="selected_apps_count">Selected: %1$d</string>
+    <string name="btn_reset_defaults">Defaults</string>
+    <string name="section_popular_messengers">Popular messengers</string>
+    <string name="section_all_apps">All installed apps</string>
+    <string name="search_no_results">No apps found for “%1$s”</string>
+    <string name="badge_default_app">Default</string>
+
+    <!-- Feed Screen -->
+    <string name="btn_sync_from_shade">Sync from shade</string>
+    <string name="btn_clear">Clear</string>
+    <string name="tag_direct_chat">Direct to chat</string>
+    <string name="tag_fallback_app">Fallback: open app</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_widget_updated">Widget updated</string>
+    <string name="snackbar_defaults_restored">Default messengers restored</string>
+    <string name="snackbar_notifications_synced">Notifications synced</string>
+    <string name="snackbar_history_cleared">History cleared</string>
+
+    <!-- Support Ukraine -->
+    <string name="section_ukraine_title">Made in Ukraine 🇺🇦</string>
+    <string name="section_ukraine_subtitle">Free, open-source, no ads</string>
+    <string name="section_ukraine_body">This widget was created in Ukraine during Russian bombings. It is completely free, and if you enjoy using it, please consider supporting Ukraine with a donation.</string>
+    <string name="donate_u24_label">Donate via UNITED24</string>
+    <string name="donate_savelife_label">Donate to Come Back Alive</string>
+</resources>

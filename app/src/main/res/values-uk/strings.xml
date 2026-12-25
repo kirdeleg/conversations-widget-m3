@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Розмови</string>
+    <string name="widget_name">Розмови</string>
+    <string name="widget_description">Віджет розмов із Telegram, Slack, Повідомлень, Viber та інших месенджерів у стилі Material 3 Expressive.</string>
+    <string name="notification_listener_label">Розмови — доступ до сповіщень</string>
+
+    <string name="tab_widget">Віджет</string>
+    <string name="tab_apps">Застосунки</string>
+    <string name="tab_feed">Розмови</string>
+    <string name="title_feed">Стрічка розмов</string>
+
+    <string name="widget_loading">Завантаження розмов…</string>
+    <string name="empty_title">Усе прочитано</string>
+    <string name="empty_subtitle">Нових повідомлень немає</string>
+    <string name="empty_feed_hint">Щойно прийде повідомлення з обраного месенджера, воно з\'явиться тут і на віджеті.</string>
+    <string name="demo_badge">Демо</string>
+    <string name="demo_tap_toast">Демо-режим: натискання відкриває реальний чат</string>
+
+    <string name="pin_widget_sent">Запит на додавання віджета надіслано</string>
+    <string name="pin_widget_unsupported">Додайте віджет через меню робочого столу</string>
+    <string name="configure_done">Готово</string>
+    <string name="cd_open_settings">Відкрити налаштування віджета</string>
+    <string name="cd_open_chat">Відкрити розмову</string>
+    <string name="cd_clear_search">Очистити</string>
+
+    <!-- Access Card -->
+    <string name="access_granted_title">Доступ до сповіщень активний</string>
+    <string name="access_needed_title">Потрібен доступ до сповіщень</string>
+    <string name="access_connected_subtitle">Слухач підключено локально • Обрано застосунків: %1$d</string>
+    <string name="access_connecting_subtitle">Доступ надано, підключення слухача… • Застосунків: %1$d</string>
+    <string name="access_needed_subtitle">100% локально на телефоні, без API та логінів, нульовий розряд батареї</string>
+    <string name="btn_grant_access">Надати доступ</string>
+    <string name="btn_refresh">Оновити</string>
+    <string name="btn_settings">Налаштування</string>
+    <string name="restricted_title">Android 13–16: якщо перемикач заблоковано</string>
+    <string name="restricted_steps">1. Натисніть «Відкрити інфо про додаток» нижче.\n2. У правому верхньому куті натисніть меню ⋮ → «Дозволити обмежені налаштування» (підтвердіть PIN/відбитком).\n3. Поверніться сюди й увімкніть «Розмови» у Доступі до сповіщень.</string>
+    <string name="btn_open_app_info">Відкрити інфо про додаток</string>
+
+    <!-- Preview Card -->
+    <string name="preview_title">Попередній перегляд</string>
+    <string name="preview_subtitle">Перевірте всі 4 адаптивні розміри віджета</string>
+    <string name="btn_add_widget">Додати віджет на робочий стіл</string>
+
+    <!-- Display Mode -->
+    <string name="display_mode_title">Режим відображення</string>
+    <string name="mode_unread_title">Тільки непрочитані</string>
+    <string name="mode_unread_subtitle">Прочитали повідомлення в месенджері → розмова одразу зникає з віджета.</string>
+    <string name="mode_recent_title">Останні розмови</string>
+    <string name="mode_recent_subtitle">Зберігає до 30 останніх чатів локально на пристрої та просто знімає бейдж непрочитаних.</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_mode_title">Демо-режим</string>
+    <string name="demo_mode_subtitle">Тестові розмови Telegram, Slack, Viber і Повідомлень для перевірки 4×1 / 2×2 / 4×3 / 4×4</string>
+
+    <!-- Language -->
+    <string name="language_title">Мова</string>
+    <string name="language_subtitle">Застосовується для додатку та віджета на робочому столі</string>
+    <string name="language_system">Системна</string>
+    <string name="language_ukrainian">Українська</string>
+    <string name="language_english">English</string>
+
+    <!-- Apps Picker -->
+    <string name="search_apps_placeholder">Пошук застосунків…</string>
+    <string name="selected_apps_count">Обрано: %1$d</string>
+    <string name="btn_reset_defaults">Стандартні</string>
+    <string name="section_popular_messengers">Популярні месенджери</string>
+    <string name="section_all_apps">Усі встановлені застосунки</string>
+    <string name="search_no_results">Нічого не знайдено за запитом «%1$s»</string>
+    <string name="badge_default_app">Базовий</string>
+
+    <!-- Feed Screen -->
+    <string name="btn_sync_from_shade">Оновити зі шторки</string>
+    <string name="btn_clear">Очистити</string>
+    <string name="tag_direct_chat">Прямий перехід у чат</string>
+    <string name="tag_fallback_app">Fallback: застосунок</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_widget_updated">Віджет оновлено</string>
+    <string name="snackbar_defaults_restored">Повернуто стандартні месенджери</string>
+    <string name="snackbar_notifications_synced">Сповіщення синхронізовано</string>
+    <string name="snackbar_history_cleared">Історію очищено</string>
+
+    <!-- Support Ukraine -->
+    <string name="section_ukraine_title">Створено в Україні 🇺🇦</string>
+    <string name="section_ukraine_subtitle">Безкоштовно, без реклами й трекерів</string>
+    <string name="section_ukraine_body">Цей віджет було створено в Україні під час російських бомбардувань. Він повністю безкоштовний — якщо він вам подобається, підтримайте Україну донатом.</string>
+    <string name="donate_u24_label">Підтримати через UNITED24</string>
+    <string name="donate_savelife_label">Підтримати «Повернись живим»</string>
+</resources>

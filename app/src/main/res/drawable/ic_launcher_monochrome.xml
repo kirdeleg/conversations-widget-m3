@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Android 13+ monochrome themed icon matching Variant 3 (8-scallop Cookie + chat cutout + unread dot) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.72"
+        android:scaleY="0.72">
+        <path
+            android:fillColor="#000000"
+            android:fillType="evenOdd"
+            android:pathData="M54,14 C60,14 63,19 68,21 C73,23 79,21 83,25 C87,29 85,35 87,40 C89,45 94,48 94,54 C94,60 89,63 87,68 C85,73 87,79 83,83 C79,87 73,85 68,87 C63,89 60,94 54,94 C48,94 45,89 40,87 C35,85 29,87 25,83 C21,79 23,73 21,68 C19,63 14,60 14,54 C14,48 19,45 21,40 C23,35 21,29 25,25 C29,21 35,23 40,21 C45,19 48,14 54,14 Z M40,42 H68 C72.5,42 76,45.5 76,50 V58 C76,62.5 72.5,66 68,66 H50 L41,73 L43.5,66 H40 C35.5,66 32,62.5 32,58 V50 C32,45.5 35.5,42 40,42 Z" />
+        <path
+            android:fillColor="#000000"
+            android:pathData="M78,30 m-7.2,0 a7.2,7.2 0 1,0 14.4,0 a7.2,7.2 0 1,0 -14.4,0" />
+    </group>
+</vector>
